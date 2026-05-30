@@ -1,0 +1,16 @@
+# vibe-clone runtime / temp artifacts (never commit)
+.vibe-clone-preview.html
+.vibe-clone-attestation.txt
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# secrets / env
+.env
+.env.*
+
+# node / os
+node_modules/
+.DS_Store
+Thumbs.db
